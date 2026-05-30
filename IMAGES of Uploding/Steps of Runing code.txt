@@ -1,0 +1,6 @@
+
+cd C:\Users\sohan\esp32cam-yolo
+
+.\.venv\Scripts\activate
+
+python detect_esp32_telegram.py
